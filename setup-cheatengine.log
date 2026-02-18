@@ -1,0 +1,28 @@
+========================================
+Lancement du script à : 14 nov. 2025 08:08:32
+Dossier script : /c/CheatEngine
+Log : /c/CheatEngine/setup-cheatengine.log
+========================================
+=== Vérification de Git ===
+Git trouvé.
+Dossier de travail : /c/CheatEngine
+=== Clonage/mise à jour du dépôt Cheat Engine (avec sous-modules) ===
+[LOG] Clonage du dépôt Cheat Engine...
+Cloning into 'cheat-engine'...
+Updating files:  72% (1816/2498)Updating files:  73% (1824/2498)Updating files:  74% (1849/2498)Updating files:  75% (1874/2498)Updating files:  76% (1899/2498)Updating files:  77% (1924/2498)Updating files:  78% (1949/2498)Updating files:  79% (1974/2498)Updating files:  80% (1999/2498)Updating files:  81% (2024/2498)Updating files:  82% (2049/2498)Updating files:  83% (2074/2498)Updating files:  84% (2099/2498)Updating files:  85% (2124/2498)Updating files:  86% (2149/2498)Updating files:  87% (2174/2498)Updating files:  88% (2199/2498)Updating files:  89% (2224/2498)Updating files:  90% (2249/2498)Updating files:  91% (2274/2498)Updating files:  92% (2299/2498)Updating files:  93% (2324/2498)Updating files:  94% (2349/2498)Updating files:  95% (2374/2498)Updating files:  96% (2399/2498)Updating files:  97% (2424/2498)Updating files:  98% (2449/2498)Updating files:  99% (2474/2498)Updating files: 100% (2498/2498)Updating files: 100% (2498/2498), done.
+=== Cheat Engine cloné dans : /c/CheatEngine/cheat-engine ===
+=== Vérification de Lazarus / Free Pascal ===
+Lazarus détecté à : C:/lazarus/lazarus.exe
+Lazarus déjà installé, étape de téléchargement/installation ignorée.
+=== Rappel compilation Cheat Engine ===
+Chemin du projet : /c/CheatEngine/cheat-engine
+Étapes :
+  - Lancer Lazarus EN TANT QU'ADMINISTRATEUR.
+  - Menu : Project -> Open Project...
+  - Fichier : cheatengine.lpi dans : /c/CheatEngine/cheat-engine
+  - Puis : Run -> Build (ou SHIFT+F9)
+Ouvrir le dossier du projet dans l'Explorateur Windows ? (o/n) [LOG] Lancement de (Windows) : C:\CheatEngine\cheat-engine
+[LOG] cd dans : C:\CheatEngine puis start "" "cheat-engine"
+Script terminé.
+Log complet dans : /c/CheatEngine/setup-cheatengine.log
+Appuie sur Entrée pour fermer...
